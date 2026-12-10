@@ -306,7 +306,7 @@ input[type=range],input[type=checkbox]{accent-color:var(--growth)}
   </section>
 
   <section class="note">
-    <p><strong>About the rates.</strong> Example rates were collected October 7, 2026: the national average savings rate of 0.37% (FDIC data, September 2026), a 3.50% APY from a major online bank's high-yield savings account, and top nationwide CD rates of 4.75% (1 year) and 5.00% (5 years). Savings rates can change at any time; a CD's rate is locked for its term. Check the bank's current rate before opening an account. Only looking at CDs? Try the <a href="/cd-calculator">CD calculator</a>. Planning to stop saving early? Try the <a href="/coast-fire-calculator">Coast FIRE calculator</a>.</p>
+    <p><strong>About the rates.</strong> Example rates were collected December 9, 2026: the national average savings rate of 0.39% (FDIC data, November 2026), a 3.50% APY from a major online bank's high-yield savings account, and top nationwide CD rates from NerdWallet of 4.55% (6 months), 4.75% (1 year), 4.85% (3 years) and 5.00% (5 years). Savings rates can change at any time; a CD's rate is locked for its term. Check the bank's current rate before opening an account. Only looking at CDs? Try the <a href="/cd-calculator">CD calculator</a>. Planning to stop saving early? Try the <a href="/coast-fire-calculator">Coast FIRE calculator</a>.</p>
     <p>By default, interest is figured from the APY and credited monthly, with deposits added at the end of each month. Change this under Advanced settings. Taxes on interest and inflation are not included. Savings accounts and CDs at FDIC-insured banks are insured up to $250,000 per depositor, per bank, per ownership category. This is an educational tool, not financial advice. <a href="/faq#savings">Read the savings FAQ</a>.</p>
   </section>
   <footer class="sitefoot">
@@ -316,10 +316,10 @@ input[type=range],input[type=checkbox]{accent-color:var(--growth)}
 </div>
 
 <script>
-const NATIONAL=0.37;
+const NATIONAL=0.39;
 const PRESETS={
-  hysa:[{l:"National avg savings",v:0.37},{l:"High-yield savings",v:3.50}],
-  cd:[{l:"Top 6-mo CD",v:4.35},{l:"Top 1-yr CD",v:4.75},{l:"Top 3-yr CD",v:4.85},{l:"Top 5-yr CD",v:5.00}]
+  hysa:[{l:"National avg savings",v:0.39},{l:"High-yield savings",v:3.50}],
+  cd:[{l:"Top 6-mo CD",v:4.55},{l:"Top 1-yr CD",v:4.75},{l:"Top 3-yr CD",v:4.85},{l:"Top 5-yr CD",v:5.00}]
 };
 const $=id=>document.getElementById(id);
 const fmt=v=>{const a=Math.abs(v);const s=a>=1e6?(a/1e6).toFixed(2)+"M":a>=1e5?Math.round(a/1e3)+"K":Math.round(a).toLocaleString();return(v<0?"-$":"$")+s};
